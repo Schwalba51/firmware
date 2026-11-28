@@ -196,11 +196,11 @@ https://github.com/brad112358/easy_E22
 // SX126X CONFIG
 #define SX126X_CS LORA_CS
 #define SX126X_DIO1 (0 + 10) // P0.10 IRQ
-// #define SX126X_DIO2_AS_RF_SWITCH
+#define SX126X_DIO2_AS_RF_SWITCH
 #define SX126X_BUSY (0 + 29) // P0.29
 #define SX126X_RESET (0 + 9) // P0.09
-#define SX126X_RXEN (0 + 17) // P0.17
-#define SX126X_TXEN (32 + 6) // P1.06
+// #define SX126X_RXEN (0 + 17) // P0.17 - RXEN podpięte na stałe do 3,3 V
+// #define SX126X_TXEN (32 + 6) // P1.06 - TXEN połączone z DIO2 na module
 
 // LR1121
 #ifdef USE_LR1121
